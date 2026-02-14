@@ -1,0 +1,5 @@
+- Se logró implementar correctamente una prueba automatizada E2E del flujo completo de compra.
+- La automatización valida exitosamente la confirmación final del pedido.
+- El ejercicio demuestra la correcta integración entre Selenium, JUnit y Maven.
+- Se validó correctamente el flujo de compra cuando el usuario ingresa datos válidos.
+- La solución puede extenderse para incluir pruebas negativas y validaciones adicionales.
